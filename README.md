@@ -13,7 +13,7 @@ I build AI agents, and help teams build software with them. Ten years in, I put 
 
 ## 🕰️ Before That
 
-- **Instack AI**, Senior Solution Architect & Engineer
+- **Instack AI**, Senior Solution Architect & Engineer (until December 2026)
   Led a four-engineer team on a multi-tenant voice agent platform, with LiveKit agents on AWS ECS and Deepgram, ElevenLabs and OpenAI in the loop. Cut response time from 2 or 3 seconds to about one.
 - **DataQueue**, Senior Full-Stack & DevOps Engineer (July 2025 to June 2026)
   Built a conversational AI platform end to end on Next.js, NestJS and MongoDB, running on GCP GKE. Stripe billing, WhatsApp messaging, and SIP telephony through LiveKit, Asterisk and Vital PBX.
