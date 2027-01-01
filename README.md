@@ -1,15 +1,15 @@
 # Hi there 👋 I'm Riyad Yahya
 
-**Agentic Engineer & Fractional CTO**
+**AI Principal Engineer**, certified by Toptal
 
 I build AI agents, and help teams build software with them. Ten years in, I put AI and voice agents into real products, and I build with agents too: Claude Code, Cursor, custom subagents and MCP servers handle the routine work while I own the architecture and review every change.
 
 ## 🧭 What I'm Working On
 
 - **BidSource**, Senior Solution Architect
-  A rate management platform for freight forwarders on Next.js, Supabase and Vercel. Shipped Opportunities, which combines buy rates, batch carrier outreach and sell rates in one flow, alongside AWS Lambda for allocation and Terraform for infrastructure.
+  A rate management platform for freight forwarders on Next.js and Supabase. AI reads carrier replies and PDFs into structured rates and cites its source for each one, and an in-app assistant answers questions about rates and customers.
 - **Yalla Bites**, Backend & DevOps Engineer
-  Backend services for a US home-chef marketplace on Next.js, Payload CMS and Supabase. Stripe payments, Nash for delivery, Shippo for shipping, and GitHub Actions and Sentry on the ops side.
+  The backend of a US home-chef marketplace on Next.js, Payload CMS and Supabase: the MCP server behind its Claude plugin, semantic search over dishes and photos, Stripe payments, and a Claude Code agent that turns tickets into draft pull requests.
 
 ## 🤖 Live Agent Plugins
 
@@ -70,4 +70,4 @@ I run a small fleet of custom Claude Code subagents that handle research, refact
 
 ---
 
-_"Agentic engineer and fractional CTO, ten years in: the discipline of a lead engineer, with the leverage of AI agents."_
+_"AI principal engineer, ten years in: the discipline of a lead engineer, with the leverage of AI agents."_
