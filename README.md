@@ -1,19 +1,32 @@
 # Hi there 👋 I'm Riyad Yahya
 
-**Senior Software Engineer & Fractional CTO — Scalable Platforms, AI & Voice**
+**AI Principal Engineer**, certified by Toptal
 
-I'm an AI-augmented Senior Engineer and Fractional CTO, ten years in. Currently full-time at **DataQueue** with selected fractional engagements at **Instack AI**, **Yalla Bites**, and **BidSource**. Full-stack on Next.js / NestJS with multi-cloud DevOps, accelerated by a stack of AI dev tools — Claude Code, Cursor, and custom subagents I've tuned over the past year. Earlier: Lead Software Engineer at **Coretava** for ~5 years.
+I build AI agents, and help teams build software with them. Ten years in, I put AI and voice agents into real products, and I build with agents too: Claude Code, Cursor, custom subagents and MCP servers handle the routine work while I own the architecture and review every change.
 
 ## 🧭 What I'm Working On
 
-- **DataQueue** — Senior Full-Stack & DevOps Engineer · _Full-time_
-  Building a conversational AI platform end-to-end on Next.js + NestJS + MongoDB, deployed on GCP GKE. Stripe billing, WhatsApp messaging, and SIP telephony via LiveKit / Asterisk / Vital PBX.
-- **Instack AI** — Fractional CTO
-  Leading a four-engineer team on a multi-tenant voice agent SaaS — Next.js + Supabase + Vercel, with LiveKit voice agents on AWS ECS and Deepgram / ElevenLabs / OpenAI in the loop.
-- **Yalla Bites** — Backend & DevOps Engineer · _Part-time_
-  Backend services for a US home-chef marketplace on Next.js + Payload CMS + Supabase. Stripe payments, Nash for delivery, Shippo for shipping, GitHub Actions and Sentry on the ops side.
-- **BidSource** — Full-Stack Engineer · _Part-time_
-  Logistics rate management platform on Next.js + Supabase + Vercel. Shipped Opportunities — multi-rate sourcing and batch carrier outreach — alongside AWS Lambda for allocation and Terraform for infra.
+- **BidSource**, Senior Solution Architect
+  A rate management platform for freight forwarders on Next.js and Supabase. AI reads carrier replies and PDFs into structured rates and cites its source for each one, and an in-app assistant answers questions about rates and customers.
+- **Yalla Bites**, Backend & DevOps Engineer
+  The backend of a US home-chef marketplace on Next.js, Payload CMS and Supabase: the MCP server behind its Claude plugin, semantic search over dishes and photos, Stripe payments, and a Claude Code agent that turns tickets into draft pull requests.
+
+## 🤖 Live Agent Plugins
+
+All three are in Claude's plugin directory.
+
+- **[Yalla Bites](https://github.com/yalla-bites/claude-plugins):** order food from home chefs without leaving Claude. Payment stays on a secure Stripe page.
+- **[North Metric](https://github.com/north-metric/claude-plugin):** see which customers are likely to churn and draft a move for each one, with a person approving it.
+- **[Canaan ERP](https://github.com/canaanhq/canaan-erp-plugin):** ask about sales, late payers, cheques and stock in Arabic or English.
+
+## 🕰️ Before That
+
+- **Instack AI**, Senior Solution Architect & Engineer (until December 2026)
+  Led a four-engineer team on a multi-tenant voice agent platform, with LiveKit agents on AWS ECS and Deepgram, ElevenLabs and OpenAI in the loop. Cut response time from 2 or 3 seconds to about one.
+- **DataQueue**, Senior Full-Stack & DevOps Engineer (July 2025 to June 2026)
+  Built a conversational AI platform end to end on Next.js, NestJS and MongoDB, running on GCP GKE. Stripe billing, WhatsApp messaging, and SIP telephony through LiveKit, Asterisk and Vital PBX.
+- **Coretava**, Lead Software Engineer
+  Five years leading the design, development and scaling of its loyalty platform.
 
 ## 🚀 Selected Achievements
 
@@ -26,15 +39,15 @@ I'm an AI-augmented Senior Engineer and Fractional CTO, ten years in. Currently 
 
 ## 🛠️ Tech Stack
 
+**Agentic Development:** Claude Code, Cursor, Claude Agent SDK, custom subagents, MCP servers
+
+**AI & Voice:** LiveKit, Deepgram, ElevenLabs, OpenAI, Whisper, Llama / Ollama, Vertex AI, Asterisk, Vital PBX, SIP
+
 **Languages:** TypeScript, JavaScript, Python, SQL, GraphQL
 
 **Frontend:** Next.js, React, Redux, MobX, Tailwind CSS, Material UI
 
 **Backend:** Node.js, NestJS, Express, Payload CMS, FastAPI — REST, GraphQL, WebSockets, microservices
-
-**AI & Voice:** LiveKit, Deepgram, ElevenLabs, OpenAI, Whisper, Llama / Ollama, Vertex AI, Asterisk, Vital PBX, SIP
-
-**AI-Augmented Dev:** Claude Code, Cursor, Claude Agent SDK, custom subagents, MCP servers
 
 **Cloud & DevOps:** GCP (GKE), AWS (ECS, EKS, EC2, Lambda, S3, CloudFront), Vercel, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins
 
@@ -49,7 +62,7 @@ I'm an AI-augmented Senior Engineer and Fractional CTO, ten years in. Currently 
 - **LinkedIn:** [linkedin.com/in/riyad-yahya](https://www.linkedin.com/in/riyad-yahya/)
 - **GitHub:** [github.com/riyadyahya](https://github.com/riyadyahya)
 - **Portfolio:** [riyadyahya.github.io](https://riyadyahya.github.io/)
-- **Book a call:** [30-min intro](https://calendar.app.google/5eh6h4PEqgRKrKsA8)
+- **Book a call:** [30-min intro](https://calendar.app.google/g1xnQQhhXEsXTe2X7)
 
 ## ⚡ Fun Fact
 
@@ -57,4 +70,4 @@ I run a small fleet of custom Claude Code subagents that handle research, refact
 
 ---
 
-_"Senior software engineer and fractional CTO, ten years in — building scalable platforms with the discipline of a lead engineer and the leverage of modern AI tooling."_
+_"AI principal engineer, ten years in: the discipline of a lead engineer, with the leverage of AI agents."_
