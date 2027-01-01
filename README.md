@@ -11,6 +11,14 @@ I build AI agents, and help teams build software with them. Ten years in, I put 
 - **Yalla Bites**, Backend & DevOps Engineer
   Backend services for a US home-chef marketplace on Next.js, Payload CMS and Supabase. Stripe payments, Nash for delivery, Shippo for shipping, and GitHub Actions and Sentry on the ops side.
 
+## 🤖 Live Agent Plugins
+
+All three are in Claude's plugin directory.
+
+- **[Yalla Bites](https://github.com/yalla-bites/claude-plugins):** order food from home chefs without leaving Claude. Payment stays on a secure Stripe page.
+- **[North Metric](https://github.com/north-metric/claude-plugin):** see which customers are likely to churn and draft a move for each one, with a person approving it.
+- **[Canaan ERP](https://github.com/canaanhq/canaan-erp-plugin):** ask about sales, late payers, cheques and stock in Arabic or English.
+
 ## 🕰️ Before That
 
 - **Instack AI**, Senior Solution Architect & Engineer (until December 2026)
