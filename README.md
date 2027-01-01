@@ -62,7 +62,7 @@ All three are in Claude's plugin directory.
 - **LinkedIn:** [linkedin.com/in/riyad-yahya](https://www.linkedin.com/in/riyad-yahya/)
 - **GitHub:** [github.com/riyadyahya](https://github.com/riyadyahya)
 - **Portfolio:** [riyadyahya.github.io](https://riyadyahya.github.io/)
-- **Book a call:** [30-min intro](https://calendar.app.google/5eh6h4PEqgRKrKsA8)
+- **Book a call:** [30-min intro](https://calendar.app.google/g1xnQQhhXEsXTe2X7)
 
 ## ⚡ Fun Fact
 
